@@ -1,0 +1,7 @@
+External.ID	Filenames	Zebrafish	Seq.batch	Condition	Sample.name
+B1DMSO	B1DMSO_1.fq.gz, B1DMSO_2.fq.gz 	B1	1	DMSO	DMSO.B1
+B1GF	B1GF_1.fq.gz, B1GF_2.fq.gz 	B1	1	GLLO	GLLO.B1
+B2DMSO	B2DMSO_1.fq.gz, B2DMSO_2.fq.gz 	B3	1	DMSO	DMSO.B2
+B2GF	B2GF_1.fq.gz, B2GF_2.fq.gz 	B3	1	GLLO	GLLO.B2
+B3-DMSO	B3-DMSO_1.fq.gz, B3-DMSO_2.fq.gz	B4	2	DMSO	DMSO.B3
+B3-GF	B3-GF_1.fq.gz, B3-GF_2.fq.gz	B4	2	GLLO	GLLO.B3

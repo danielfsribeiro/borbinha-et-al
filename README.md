@@ -1,0 +1,7 @@
+# Metabolic reprogramming regulates histone lactylation during zebrafish caudal fin regeneration
+Tissue regeneration relies on precise molecular mechanisms controlling cell fate transitions, with cell metabolism emerging as a key regulator. Lactate-derived histone lactylation has recently been identified as an important epigenetic modification involved in the regulation of gene expression across various biological processes. In this study, we report an increase in global histone lactylation and H3K18Lac levels in the mesenchyme and osteoblasts of the zebrafish caudal fin, during the early stages of regeneration. Our findings demonstrate that this epigenetic modification is functionally regulated by increased lactate levels, while inhibition of glycolysis and lactate production significantly reduces histone lactylation. These results suggest that metabolic reprogramming, in response to caudal fin injury, regulates histone lactylation, potentially modulating gene expression essential for cell plasticity and proliferation. This study expands our understanding of how metabolic-epigenetic interactions influence regenerative processes, providing valuable insights for the development of novel therapeutic strategies to enhance tissue repair.  
+
+## RNA-seq analysis code
+Run `preprocess_counts.sh` to generate the count matrix from STAR output.  
+Run `analysis.sh` to generate the tables and figures of the paper.  
+NOTE: Run the scripts from the top level folder of this respository.
